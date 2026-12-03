@@ -1,20 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projekti 2a</title>
-
+    <title>Juna-aikataulut</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
+    <header>
+        <h1>Juna-aikataulut</h1>
+    </header>
+    <!-- Aseman valinta listasta -->
+    <main>
+        <section class="controls">
+            <div class="control-group">
+                <label for="station-select">Valitse asema:</label>
+                <select id="station-select">
+                    <option value="">Ladataan asemia...</option>
+                </select>
+            </div>
 
-    <section><h1>Hello</h1></section>
-    <section><h2>Hey</h2></section>
-    <section><h3>Greetings</h3></section>
+            <!-- Suodata-tekstikenttä -->
+            <div class="control-group">
+                <label for="custom-search">Suodata:</label>
+                <input type="text" id="custom-search" placeholder="Junan tunnus...">
+            </div>
 
+            <button id="refresh-btn" type="button">Päivitä aikataulut</button>
+        </section>
+
+        <div id="status-message" class="status"></div>
+
+        <!-- Hakutuloksien taulukko otsikot-->
+        <section class="results">
+            <table id="timetable">
+                <thead>
+                    <tr>
+                        <th>Juna</th>
+                        <th>Tyyppi</th>
+                        <th>Suunta</th>
+                        <th>Aikataulu</th>
+                        <th>Ennuste</th>
+                        <th>Raide</th>
+                    </tr>
+                </thead>
+                <tbody id="timetable-body">
+                    <!-- Hakutulokset tulee tähän -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lähde: Fintraffic / digitraffic.fi</p>
+    </footer>
 
 
 </body>
+
 </html>

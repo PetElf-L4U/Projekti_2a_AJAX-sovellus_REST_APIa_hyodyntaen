@@ -1,28 +1,21 @@
 # Projektin nimi
 
-**Tekijä(t):** Kirjoita tähän oma nimesi / tekijöiden nimet
+**Tekijä:** Petteri Elf
 
 ## Projektisuunnitelma
 
 ### Projektin idea
 
-Kuvaile lyhyesti, mitä sovelluksesi tekee ja kenelle se on tarkoitettu.
-
+Sovellus poimii digitraffic.fi sivun APIa hyödyntäen Suomen junaliikenteen, ja suodattaa sitä asemakohtaisesti.  Sovellus on suunnattu ihmisille, jotka haluavat nähdä valitsemansa aseman juna-aikataulun ja tietoja siihen liittyen, esim. lähtöraiteen ja ajankohdan.
 ### Suunnitellut toiminnot
 
-Listaa vähintään kolme sovellukseesi suunniteltua toimintoa:
-
-- Toiminto 1
-- Toiminto 2
-- Toiminto 3
+- Sovelluksesta voi valita haluamansa suomalaisen juna-aseman alasveto-valikosta.
+- Junia on mahdollista suodattaa vapaamuotoisella tekstikenttä-syötteellä.
+- Listan tietojen päivitys napilla
 
 ### Rautalankamalli / luonnos
 
-Lisää tähän kuva käsin piirtämästäsi tai digitaalisesti tehdystä sovelluksen luonnoksesta. Luonnoksessa tulee näkyä sovelluksen pääasiallinen näkymä ja tärkeimmät elementit.
-
-Esimerkki kuvan lisäämisestä:
-
-![Rautalankamalli](img/wireframe.png)
+![img/wireframe.png]
 
 ## Verkkolinkit
 
@@ -32,9 +25,7 @@ Esimerkki kuvan lisäämisestä:
 
 ## Tietoja sovelluksesta
 
-**[Projektin nimi]** on verkkosovellus, joka ...
-
-Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
+**[Juna-aikataulut]** on verkkosovellus, joka on tarkoitettu Suomen junaliikenteen seuraamiseen. Valikosta käyttäjä voi valita haluamansa aseman. Tekstisyöte-hakukentällä on mahdollista suodattaa junia, esim. "I (8905)". Sovellus on suunnattu ihmisille, jotka haluavat helposti tarkistaa juna-aikataulun reaaliaikaisesta palvelusta.
 
 ## Teknologiat
 
@@ -43,16 +34,14 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 - HTML – sivun rakenne
 - CSS – ulkoasu ja asettelu
 - JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
-- localStorage – tietojen tallentaminen selaimeen, jos käytit sitä
+- Digitraffic REST API - Reaaliaikainen rautatieliikenteen avoin rajapinta
+- AJAX / Fetch API & JSON - Tiedonhaku ja JSON-muotoisen datan jäsentäminen
 
 ## Sovelluksen käyttö
 
-Kirjoita lyhyet käyttöohjeet sovellukselle.
-
 1. Avaa julkaistu sovellus yllä olevasta linkistä.
-2. Täytä lomakkeen kentät.
-3. Lisää, muokkaa, poista tai merkitse kohteita tehdyiksi.
-4. Päivitä sivu ja tarkista, säilyvätkö tiedot selaimessa, jos käytit localStoragea.
+2. Valitse haluamasi juna-asema alasveto-valikosta.
+3. Tarvittaessa, voit suodattaa listaa junan tunnuksen perusteella, esim. "K", "I (1234)" tai "IC".  
 
 ## Sovelluksen käynnistäminen paikallisesti
 
@@ -62,48 +51,30 @@ Kirjoita lyhyet käyttöohjeet sovellukselle.
 
 ## Kuvakaappaukset
 
-Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksestasi.
-
-Esimerkki kuvan lisäämisestä:
-
-![Kuvakaappaus sovelluksesta](img/screenshot.png)
+![img/screenshot.png]
 
 ## Tunnetut virheet / puutteet
 
-Kerro, jos sovelluksessa on tunnettuja virheitä, puuttuvia toimintoja tai muita rajoituksia.
-
-Jos tunnettuja virheitä ei ole, kirjoita: **Ei tunnettuja virheitä.**
-
-## Työn jakautuminen
-
-*Täytä tämä osio vain, jos teit projektin parityönä.*
-
-Kuvaile, miten työ jakautui ja miten yhteistyö sujui.
-
-- Tekijä 1: ...
-- Tekijä 2: ...
+- Junien suodattaminen ei välttämättä aina toimi odotetulla tavalla. 
+  - Tätä voi yrittää kiertää tarkentamalla hakua, esim. "I (...)"
 
 ## Oma arvio ja oppimisen reflektointi
 
 Pohdi työtäsi ja oppimisprosessiasi.
 
-- Missä onnistuin?
-- Mikä oli haastavaa?
-- Mitä parantaisin, jos aikaa olisi enemmän?
-- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta?
-- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?
-- Oma arvio projektista: **xx/10 pistettä**
+- Missä onnistuin? Käyttöliittymä on yksinkertainen, mutta selkeähkö.
+- Mikä oli haastavaa? JavaScript, DOM-skriptaus ja API käsittely ja näiden hahmottaminen.
+- Mitä parantaisin, jos aikaa olisi enemmän? Lisää toiminnallisuuksia, käännökset ja parempi responsiivisuus.
+- Mitä opin HTML:stä, CSS:stä, JavaScriptistä ja DOM-skriptauksesta? HTML ja CSS, opin parempaa jäsentelyä. JavaScriptissä uusia metodeja ja rakenteen hallintaa. REST APIn käyttöä.
+- Mikä jäi epäselväksi tai mistä haluaisin oppia lisää? DOM-skriptausta ja JavaScriptiä saa kyllä paukuttaa vieläkin. APIen kanssa oli ehkä vähän vielä haasteita, mutta uskoisin niiden selviävän tulevaisuudessa.
+- Oma arvio projektista: **6/10 pistettä**
 
 ## Lähteet ja kiitokset
 
-Listaa kaikki projektissa käyttämäsi lähteet, tutoriaalit, kuvat ja koodiesimerkit.
-
-Jos käytit ChatGPT:tä, GitHub Copilotia tai muuta tekoälytyökalua, mainitse se tässä ja kerro lyhyesti, miten se tuki työskentelyäsi.
-
-- [Lähteen tai tutoriaalin nimi](https://example.com/)
-- [Kuvalähde](https://example.com/)
-- Käytetty tekoälytyökalu: ...
-  - Miten työkalua käytettiin: ...
+- [https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event]
+- [https://www.w3schools.com/]
+- Käytetty tekoälytyökalu: Google Gemini 4 
+  - Miten työkalua käytettiin: Selvittelin REST APIin liittyen tietoja ja osoitteita, sekä JavaScriptin ja DOM-skriptauksen esimerkkejä ja selvennyksiä.
 
   ## Lisenssi
 
