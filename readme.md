@@ -15,12 +15,12 @@ Sovellus poimii digitraffic.fi sivun APIa hyödyntäen Suomen junaliikenteen, ja
 
 ### Rautalankamalli / luonnos
 
-![img/wireframe.png]
+[img/wireframe.png]
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** [Lisää tähän GitHub Pages -osoite](https://yourusername.github.io/your-repository/)
-- **GitHub-repositorio:** [Lisää tähän repositorion osoite](https://github.com/yourusername/your-repository)
+- **Julkaistu sovellus:** [https://petelf-l4u.github.io/Projekti_2a_AJAX-sovellus_REST_APIa_hyodyntaen/]
+- **GitHub-repositorio:** [https://github.com/PetElf-L4U/Projekti_2a_AJAX-sovellus_REST_APIa_hyodyntaen]
 - **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
 
 ## Tietoja sovelluksesta
@@ -51,7 +51,7 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 
 ## Kuvakaappaukset
 
-![img/screenshot.png]
+[img/screenshot.png]
 
 ## Tunnetut virheet / puutteet
 
