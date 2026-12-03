@@ -22,7 +22,7 @@ Sovellus poimii digitraffic.fi sivun APIa hyödyntäen Suomen junaliikenteen, ja
 
 - **Julkaistu sovellus:** [https://petelf-l4u.github.io/Projekti_2a_AJAX-sovellus_REST_APIa_hyodyntaen/]
 - **GitHub-repositorio:** [https://github.com/PetElf-L4U/Projekti_2a_AJAX-sovellus_REST_APIa_hyodyntaen]
-- **Projektin videoesittely:** [Lisää tähän videon osoite](https://example.com/)
+- **Projektin videoesittely:** [https://youtu.be/NN_2WXU3rtw]
 
 ## Tietoja sovelluksesta
 
