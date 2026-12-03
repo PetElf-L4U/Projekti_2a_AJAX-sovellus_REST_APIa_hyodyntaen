@@ -15,7 +15,8 @@ Sovellus poimii digitraffic.fi sivun APIa hyödyntäen Suomen junaliikenteen, ja
 
 ### Rautalankamalli / luonnos
 
-[img/wireframe.png]
+![Wireframe](img/wireframe.png)
+
 
 ## Verkkolinkit
 
@@ -51,7 +52,7 @@ Kuvaile, mitä teknologioita käytit ja mikä niiden rooli oli projektissasi.
 
 ## Kuvakaappaukset
 
-[img/screenshot.png]
+![img/screenshot.png](img/screenshot.png)
 
 ## Tunnetut virheet / puutteet
 
