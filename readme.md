@@ -1,4 +1,4 @@
-# Projektin nimi
+# Juna-aikataulut-sovellus Digitrafficin LIVE JSON APIa hyödyntäen
 
 **Tekijä:** Petteri Elf
 
